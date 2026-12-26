@@ -1,0 +1,4 @@
+interface:
+  display_name: "伝わる日本語"
+  short_description: "ふだんの返答や報告、原稿などを、読み手に合う自然な日本語で書く"
+  default_prompt: "$ja-clarity を使い、読み手と場面に合う自然な日本語で答えてください。"
