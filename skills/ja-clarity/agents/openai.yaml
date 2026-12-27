@@ -1,4 +1,4 @@
 interface:
   display_name: "自然な日本語"
-  short_description: "「それ、本質です」のようなAI臭い返しをせず、自然な日本語で書く"
-  default_prompt: "$ja-clarity を使い、人がふつうに書く、自然な日本語で答えてください。"
+  short_description: "読む人と場面に合った、落ち着いた自然な日本語で書く"
+  default_prompt: "$ja-clarity を使い、読む人と場面に合った、落ち着いた自然な日本語で書いてください。"
