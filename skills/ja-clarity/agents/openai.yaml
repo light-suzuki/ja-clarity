@@ -1,4 +1,4 @@
 interface:
   display_name: "自然な日本語"
-  short_description: "読む人と場面に合った、落ち着いた自然な日本語で書く"
-  default_prompt: "$ja-clarity を使い、読む人と場面に合った、落ち着いた自然な日本語で書いてください。"
+  short_description: "新聞や教科書のような、題材だけが見える自然な日本語で書く"
+  default_prompt: "$ja-clarity を使い、新聞や教科書のような、題材だけが見える自然な日本語で書いてください。"
